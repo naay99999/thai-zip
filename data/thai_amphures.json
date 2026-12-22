@@ -1108,7 +1108,7 @@
   {
     "id": 2210,
     "name_th": "เขาคิชฌกูฏ",
-    "name_en": "Khoa Khitchakut",
+    "name_en": "Khao Khitchakut",
     "province_id": 13,
     "deleted_at": null
   },
@@ -1528,7 +1528,7 @@
   {
     "id": 3022,
     "name_th": "หนองบุญมาก",
-    "name_en": "Nong Bunnak",
+    "name_en": "Nong Bun Mak",
     "province_id": 19,
     "deleted_at": null
   },
@@ -1738,7 +1738,7 @@
   {
     "id": 3120,
     "name_th": "โนนดินแดง",
-    "name_en": "Din Daeng",
+    "name_en": "Non Din Daeng",
     "province_id": 20,
     "deleted_at": null
   },
@@ -2444,8 +2444,8 @@
   },
   {
     "id": 3802,
-    "name_th": "เซกา",
-    "name_en": "Seka",
+    "name_th": "พรเจริญ",
+    "name_en": "Phon Charoen",
     "province_id": 77,
     "deleted_at": null
   },
@@ -2458,15 +2458,15 @@
   },
   {
     "id": 3804,
-    "name_th": "พรเจริญ",
-    "name_en": "Phon Charoen",
+    "name_th": "เซกา",
+    "name_en": "Seka",
     "province_id": 77,
     "deleted_at": null
   },
   {
     "id": 3805,
-    "name_th": "ศรีวิไล",
-    "name_en": "Si Wilai",
+    "name_th": "ปากคาด",
+    "name_en": "Pak Khat",
     "province_id": 77,
     "deleted_at": null
   },
@@ -2479,8 +2479,8 @@
   },
   {
     "id": 3807,
-    "name_th": "ปากคาด",
-    "name_en": "Pak Khat",
+    "name_th": "ศรีวิไล",
+    "name_en": "Si Wilai",
     "province_id": 77,
     "deleted_at": null
   },
@@ -2851,7 +2851,7 @@
   {
     "id": 4125,
     "name_th": "ประจักษ์ศิลปาคม",
-    "name_en": "rachak-sinlapakhom",
+    "name_en": "Prachaksinlapakhom",
     "province_id": 29,
     "deleted_at": null
   },
@@ -3047,7 +3047,7 @@
   {
     "id": 4405,
     "name_th": "เชียงยืน",
-    "name_en": "Kantharawichai",
+    "name_en": "Chiang Yuen",
     "province_id": 32,
     "deleted_at": null
   },
@@ -3243,7 +3243,7 @@
   {
     "id": 4520,
     "name_th": "ทุ่งเขาหลวง",
-    "name_en": "Thung Khao Luangกิ่",
+    "name_en": "Thung Khao Luang",
     "province_id": 33,
     "deleted_at": null
   },

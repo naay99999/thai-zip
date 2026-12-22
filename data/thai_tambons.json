@@ -4922,7 +4922,7 @@
   {
     "id": 150601,
     "zip_code": 14110,
-    "name_th": "ไผ่จำศีล",
+    "name_th": "ไผ่จำศิล",
     "name_en": "Phai Cham Sin",
     "amphure_id": 1506,
     "deleted_at": null
@@ -8697,7 +8697,7 @@
   },
   {
     "id": 210312,
-    "zip_code": 21110,
+    "zip_code": 21170,
     "name_th": "พังราด",
     "name_en": "Phang Rat",
     "amphure_id": 2103,
@@ -10161,7 +10161,7 @@
   },
   {
     "id": 240403,
-    "zip_code": 24180,
+    "zip_code": 24130,
     "name_th": "บางวัว",
     "name_en": "Bang Wua",
     "amphure_id": 2404,
@@ -10169,7 +10169,7 @@
   },
   {
     "id": 240404,
-    "zip_code": 24180,
+    "zip_code": 24130,
     "name_th": "บางสมัคร",
     "name_en": "Bang Samak",
     "amphure_id": 2404,
@@ -10185,7 +10185,7 @@
   },
   {
     "id": 240406,
-    "zip_code": 24180,
+    "zip_code": 24130,
     "name_th": "บางเกลือ",
     "name_en": "Bang Kluea",
     "amphure_id": 2404,
@@ -10209,7 +10209,7 @@
   },
   {
     "id": 240409,
-    "zip_code": 24180,
+    "zip_code": 24130,
     "name_th": "พิมพา",
     "name_en": "Phimpha",
     "amphure_id": 2404,
@@ -10225,7 +10225,7 @@
   },
   {
     "id": 240411,
-    "zip_code": 24180,
+    "zip_code": 24130,
     "name_th": "หอมศีล",
     "name_en": "Hom Sin",
     "amphure_id": 2404,
@@ -11929,7 +11929,7 @@
   },
   {
     "id": 300104,
-    "zip_code": 30310,
+    "zip_code": 30000,
     "name_th": "โคกสูง",
     "name_en": "Khok Sung",
     "amphure_id": 3001,
@@ -12017,7 +12017,7 @@
   },
   {
     "id": 300115,
-    "zip_code": 30310,
+    "zip_code": 30000,
     "name_th": "บ้านโพธิ์",
     "name_en": "Ban Pho",
     "amphure_id": 3001,
@@ -12025,7 +12025,7 @@
   },
   {
     "id": 300116,
-    "zip_code": 30310,
+    "zip_code": 30000,
     "name_th": "จอหอ",
     "name_en": "Cho Ho",
     "amphure_id": 3001,
@@ -12073,7 +12073,7 @@
   },
   {
     "id": 300122,
-    "zip_code": 30310,
+    "zip_code": 30000,
     "name_th": "ตลาด",
     "name_en": "Talat",
     "amphure_id": 3001,
@@ -12097,7 +12097,7 @@
   },
   {
     "id": 300125,
-    "zip_code": 30310,
+    "zip_code": 30000,
     "name_th": "หนองไข่น้ำ",
     "name_en": "Nong Khai Nam",
     "amphure_id": 3001,
@@ -31683,7 +31683,7 @@
     "id": 470704,
     "zip_code": 47270,
     "name_th": "สุวรรณคาม",
-    "name_en": "*Suwannakarm",
+    "name_en": "Suwannakham",
     "amphure_id": 4707,
     "deleted_at": null
   },
@@ -34874,8 +34874,8 @@
   {
     "id": 501805,
     "zip_code": 50310,
-    "name_th": "สบโขง",
-    "name_en": "Sop Khong",
+    "name_th": "แม่หลอง",
+    "name_en": "Mae Long",
     "amphure_id": 5018,
     "deleted_at": null
   },
@@ -35050,7 +35050,7 @@
   {
     "id": 502202,
     "zip_code": 50360,
-    "name_th": "ทุ่งปี้",
+    "name_th": "ทุ่งปี๊",
     "name_en": "Thung Pi",
     "amphure_id": 5022,
     "deleted_at": null
@@ -38345,7 +38345,7 @@
   },
   {
     "id": 551502,
-    "zip_code": 55220,
+    "zip_code": 55130,
     "name_th": "ขุนน่าน",
     "name_en": "Khun Nan",
     "amphure_id": 5515,
@@ -40346,7 +40346,7 @@
   {
     "id": 600113,
     "zip_code": 60000,
-    "name_th": "วัดไทร",
+    "name_th": "วัดไทรย์",
     "name_en": "Wat Sai",
     "amphure_id": 6001,
     "deleted_at": null
@@ -53946,7 +53946,7 @@
   {
     "id": 840902,
     "zip_code": 84230,
-    "name_th": "พระแสง",
+    "name_th": "พะแสง",
     "name_en": "Phasaeng",
     "amphure_id": 8409,
     "deleted_at": null
@@ -54259,7 +54259,7 @@
     "id": 841505,
     "zip_code": 84190,
     "name_th": "เขานิพันธ์",
-    "name_en": "*Khao Niphan",
+    "name_en": "Khao Niphan",
     "amphure_id": 8415,
     "deleted_at": null
   },
@@ -56305,7 +56305,7 @@
   },
   {
     "id": 901604,
-    "zip_code": 90110,
+    "zip_code": 90115,
     "name_th": "คลองหลา",
     "name_en": "Khlong La",
     "amphure_id": 9016,
@@ -56625,7 +56625,7 @@
   },
   {
     "id": 920106,
-    "zip_code": 92170,
+    "zip_code": 92000,
     "name_th": "นาบินหลา",
     "name_en": "Na Bin La",
     "amphure_id": 9201,
