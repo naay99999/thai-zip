@@ -158,6 +158,49 @@ describe('defaultIndex integration', () => {
     expect(results.every(r => r.provinceNameTh === 'เชียงใหม่' && r.zipCode === '58130')).toBe(true)
   })
 
+  // เซกา/พรเจริญ and ปากคาด/ศรีวิไล once had their names swapped, which put 27
+  // tambons under the wrong district (see data/SOURCE.md).
+  it.each([
+    ['พรเจริญ', '38180', 7],
+    ['เซกา', '38150', 9],
+    ['ปากคาด', '38190', 6],
+    ['ศรีวิไล', '38210', 5],
+  ])('places the tambons of อำเภอ%s (Bueng Kan) under zip %s', (amphure, zip, count) => {
+    const records = index.records.filter(r => r.provinceNameTh === 'บึงกาฬ' && r.amphureNameTh === amphure)
+    expect(records).toHaveLength(count)
+    expect(records.every(r => r.zipCode === zip)).toBe(true)
+    expect(records.some(r => r.tambonNameTh === amphure)).toBe(true)
+  })
+
+  it.each([
+    ['บางวัว', 'บางปะกง', '24130'],
+    ['พิมพา', 'บางปะกง', '24130'],
+    ['จอหอ', 'เมืองนครราชสีมา', '30000'],
+    ['พังราด', 'แกลง', '21170'],
+    ['ขุนน่าน', 'เฉลิมพระเกียรติ', '55130'],
+    ['คลองหลา', 'คลองหอยโข่ง', '90115'],
+    ['นาบินหลา', 'เมืองตรัง', '92000'],
+    // Correct here but different upstream — guards against a blind re-import.
+    ['ศีรษะจรเข้ใหญ่', 'บางเสาธง', '10570'],
+    ['เกาะหมาก', 'เกาะกูด', '23120'],
+    ['ขุนกระทิง', 'เมืองชุมพร', '86190'],
+    ['กระหวะ', 'มายอ', '94190'],
+  ])('uses the Thailand Post zip code for ตำบล%s (%s)', (tambon, amphure, zip) => {
+    const records = index.records.filter(r => r.tambonNameTh === tambon && r.amphureNameTh === amphure)
+    expect(records.map(r => r.zipCode)).toEqual([zip])
+  })
+
+  it.each(['24180', '30310'])('does not return the retired zip %s', zip => {
+    expect(lookupByZipCode(index, zip)).toHaveLength(0)
+  })
+
+  it('has clean English names (Latin script, capitalized)', () => {
+    const names = index.records.flatMap(r => [r.provinceNameEn, r.amphureNameEn, r.tambonNameEn])
+    expect([...new Set(names)].filter(n => !/^[A-Z][^\u0E00-\u0E7F]*$/.test(n))).toEqual([])
+    expect(names).toContain('Lopburi')
+    expect(names).toContain('Bueng Kan')
+  })
+
   it('indexes every bundled tambon (no tambon is orphaned from its amphure)', () => {
     expect(index.records).toHaveLength(defaultTambons.length)
   })

@@ -44,7 +44,7 @@
   {
     "id": 7,
     "name_th": "ลพบุรี",
-    "name_en": "Loburi",
+    "name_en": "Lopburi",
     "geography_id": 2,
     "deleted_at": null
   },
@@ -534,7 +534,7 @@
   {
     "id": 77,
     "name_th": "บึงกาฬ",
-    "name_en": "buogkan",
+    "name_en": "Bueng Kan",
     "geography_id": 3,
     "deleted_at": null
   }
