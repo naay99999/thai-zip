@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.10](https://github.com/naay99999/thai-zip/compare/thaizip-v0.7.9...thaizip-v0.7.10) (2026-12-22)
+
+
+### Bug Fixes
+
+* correct Bueng Kan districts, zip codes and misspelled names ([29dd7c5](https://github.com/naay99999/thai-zip/commit/29dd7c52e95d55eb0c5fa1ae734b9f8c66956466))
+* correct Bueng Kan districts, zip codes and misspelled names ([c6ecbc1](https://github.com/naay99999/thai-zip/commit/c6ecbc1efe2059bbb4cd722306534f67179349ac))
+
 ## [0.7.9](https://github.com/naay99999/thai-zip/compare/thaizip-v0.7.8...thaizip-v0.7.9) (2026-10-29)
 
 
